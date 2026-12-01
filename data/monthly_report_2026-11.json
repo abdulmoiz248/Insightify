@@ -1,0 +1,219 @@
+{
+  "total_commits": 15,
+  "total_hours": 3.5,
+  "active_days": 7,
+  "languages": {
+    "Python": 7,
+    "Markdown": 7
+  },
+  "repositories": {
+    "LeetCode-Attempts": 15
+  },
+  "commits_by_day": {
+    "2026-11-01": 0,
+    "2026-11-02": 2,
+    "2026-11-03": 2,
+    "2026-11-04": 3,
+    "2026-11-05": 0,
+    "2026-11-06": 0,
+    "2026-11-07": 0,
+    "2026-11-08": 0,
+    "2026-11-09": 0,
+    "2026-11-10": 0,
+    "2026-11-11": 0,
+    "2026-11-12": 0,
+    "2026-11-13": 2,
+    "2026-11-14": 0,
+    "2026-11-15": 0,
+    "2026-11-16": 0,
+    "2026-11-17": 2,
+    "2026-11-18": 0,
+    "2026-11-19": 0,
+    "2026-11-20": 0,
+    "2026-11-21": 0,
+    "2026-11-22": 0,
+    "2026-11-23": 2,
+    "2026-11-24": 0,
+    "2026-11-25": 0,
+    "2026-11-26": 0,
+    "2026-11-27": 2,
+    "2026-11-28": 0,
+    "2026-11-29": 0,
+    "2026-11-30": 0
+  },
+  "commits_by_week": {
+    "Week 44": 0,
+    "Week 45": 7,
+    "Week 46": 2,
+    "Week 47": 2,
+    "Week 48": 4,
+    "Week 49": 0
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-11-01",
+      "commits": 0,
+      "hours": 0.0
+    },
+    {
+      "date": "2026-11-02",
+      "commits": 2,
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-03",
+      "commits": 2,
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-04",
+      "commits": 3,
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-05",
+      "commits": 0,
+      "hours": 0.0
+    },
+    {
+      "date": "2026-11-06",
+      "commits": 0,
+      "hours": 0.0
+    },
+    {
+      "date": "2026-11-07",
+      "commits": 0,
+      "hours": 0.0
+    },
+    {
+      "date": "2026-11-08",
+      "commits": 0,
+      "hours": 0.0
+    },
+    {
+      "date": "2026-11-09",
+      "commits": 0,
+      "hours": 0.0
+    },
+    {
+      "date": "2026-11-10",
+      "commits": 0,
+      "hours": 0.0
+    },
+    {
+      "date": "2026-11-11",
+      "commits": 0,
+      "hours": 0.0
+    },
+    {
+      "date": "2026-11-12",
+      "commits": 0,
+      "hours": 0.0
+    },
+    {
+      "date": "2026-11-13",
+      "commits": 2,
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-14",
+      "commits": 0,
+      "hours": 0.0
+    },
+    {
+      "date": "2026-11-15",
+      "commits": 0,
+      "hours": 0.0
+    },
+    {
+      "date": "2026-11-16",
+      "commits": 0,
+      "hours": 0.0
+    },
+    {
+      "date": "2026-11-17",
+      "commits": 2,
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-18",
+      "commits": 0,
+      "hours": 0.0
+    },
+    {
+      "date": "2026-11-19",
+      "commits": 0,
+      "hours": 0.0
+    },
+    {
+      "date": "2026-11-20",
+      "commits": 0,
+      "hours": 0.0
+    },
+    {
+      "date": "2026-11-21",
+      "commits": 0,
+      "hours": 0.0
+    },
+    {
+      "date": "2026-11-22",
+      "commits": 0,
+      "hours": 0.0
+    },
+    {
+      "date": "2026-11-23",
+      "commits": 2,
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-24",
+      "commits": 0,
+      "hours": 0.0
+    },
+    {
+      "date": "2026-11-25",
+      "commits": 0,
+      "hours": 0.0
+    },
+    {
+      "date": "2026-11-26",
+      "commits": 0,
+      "hours": 0.0
+    },
+    {
+      "date": "2026-11-27",
+      "commits": 2,
+      "hours": 0.5
+    },
+    {
+      "date": "2026-11-28",
+      "commits": 0,
+      "hours": 0.0
+    },
+    {
+      "date": "2026-11-29",
+      "commits": 0,
+      "hours": 0.0
+    },
+    {
+      "date": "2026-11-30",
+      "commits": 0,
+      "hours": 0.0
+    }
+  ],
+  "total_days": 30,
+  "avg_commits_per_day": 0.5,
+  "total_repos": 1,
+  "top_repositories": [
+    "LeetCode-Attempts"
+  ],
+  "longest_streak": 3,
+  "month": "November 2026",
+  "month_str": "2026-11",
+  "ai_insights": "## Learning Progress Check\n7/30 days active (23.3% of the month) - sporadic at best - real learning needs regular coding. 15 commits in 3.5h equals 4.3 commits/hour. Longest streak: 3 days shows your discipline level. Consistent practice builds muscle memory, sporadic coding doesn't.\n\n## Skill Development Analysis\nWorking across 1 repositories with 2 languages (primary: Python). good focus - building depth through concentrated effort. Top projects: LeetCode-Attempts. Deep understanding comes from completing projects, not starting many.\n\n## Reality Check (What's Actually Happening)\n- Only 7/30 active days - you're not building the daily coding habit that accelerates learning\n- Longest streak is 3 days - where's the discipline? Consistency compounds\n\n## What You Need to Do\n- Code every single day, even just 30 mins - you're at 23.3%, aim for 80%+\n- Build a 7+ day streak (current: 3) - daily practice is non-negotiable for real skill growth",
+  "chart_paths": [
+    "/home/runner/work/Insightify/Insightify/charts/daily_commits_2026-11.png",
+    "/home/runner/work/Insightify/Insightify/charts/languages_2026-11.png",
+    "/home/runner/work/Insightify/Insightify/charts/top_repos_2026-11.png"
+  ]
+}
